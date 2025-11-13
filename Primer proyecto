@@ -1,0 +1,12 @@
+meme_dict = {
+            "CRINGE": "Algo excepcionalmente raro o embarazoso",
+            "LOL": "Una respuesta común a algo gracioso",
+            "BRAINROT": "Animal combinado con objetos generado por IA ",
+            "MILIPILI": "Persona engreida"
+            }
+
+word = input("Escribe una palabra que no entiendas (con mayusculas)")
+if word in meme_dict.keys():
+    print(meme_dict[word])
+else:
+    print("Esa palabra no se encuentra en el diccionario de palabras")
